@@ -10,3 +10,6 @@
 ### Lamp [F0X_jL](https://block-display.com/author/f0x_jl/) via [BDModels](https://block-display.com/)
 ![lamp recipe](https://github.com/user-attachments/assets/d6fb2f71-0ee5-4952-8210-16ffba3bb3fb)
 
+### Sitting Skeleton [Miiidav](https://block-display.com/author/midav/) via [BDModels](https://block-display.com/)
+![sitting skeleton recipe](https://github.com/user-attachments/assets/517608ca-e8c7-4b8a-93bb-ccf6b4fa6057)
+
