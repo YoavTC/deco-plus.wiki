@@ -4,3 +4,5 @@
 ### Controller [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/)
 ![controller recipe](https://github.com/user-attachments/assets/e6e8c922-27e0-498f-9811-72be354c77bd)
 
+### Fire Log Pile [HappyWaffle5897](https://block-display.com/author/goodentity/) via [BDModels](https://block-display.com/)
+![fire log pile recipe](https://github.com/user-attachments/assets/11cbd0ab-b321-4536-84b1-423c42b6bf64)
