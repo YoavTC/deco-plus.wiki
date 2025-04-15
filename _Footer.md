@@ -13,3 +13,7 @@
 ### Sitting Skeleton [Miiidav](https://block-display.com/author/midav/) via [BDModels](https://block-display.com/)
 ![sitting skeleton recipe](https://github.com/user-attachments/assets/517608ca-e8c7-4b8a-93bb-ccf6b4fa6057)
 
+### Telescope [AlmazAr3](https://block-display.com/author/almazar/) via [BDModels](https://block-display.com/)
+![telescope recipe](https://github.com/user-attachments/assets/0c15f031-be93-49a7-9dc6-9038074d01cc)
+
+
