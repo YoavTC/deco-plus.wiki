@@ -6,3 +6,7 @@
 
 ### Fire Log Pile [HappyWaffle5897](https://block-display.com/author/goodentity/) via [BDModels](https://block-display.com/)
 ![fire log pile recipe](https://github.com/user-attachments/assets/11cbd0ab-b321-4536-84b1-423c42b6bf64)
+
+### Lamp [F0X_jL](https://block-display.com/author/f0x_jl/) via [BDModels](https://block-display.com/)
+![lamp recipe](https://github.com/user-attachments/assets/d6fb2f71-0ee5-4952-8210-16ffba3bb3fb)
+
