@@ -1,19 +1,12 @@
-### Caution Sign [AlmazAr3](https://block-display.com/author/almazar/) via [BDModels](https://block-display.com/)
-![caution sign recipe](https://github.com/user-attachments/assets/2a4137eb-79b9-4d59-97f7-005ec175a50d)
+# Decorations
+| Caution Sign [AlmazAr3](https://block-display.com/author/almazar/) via [BDModels](https://block-display.com/) | Controller [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/) | ### Fire Log Pile [HappyWaffle5897](https://block-display.com/author/goodentity/) via [BDModels](https://block-display.com/) |
+|-|-|-|
+| ![caution sign recipe](https://github.com/user-attachments/assets/2a4137eb-79b9-4d59-97f7-005ec175a50d) | ![controller recipe](https://github.com/user-attachments/assets/e6e8c922-27e0-498f-9811-72be354c77bd) | ![fire log pile recipe](https://github.com/user-attachments/assets/11cbd0ab-b321-4536-84b1-423c42b6bf64)
 
-### Controller [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/)
-![controller recipe](https://github.com/user-attachments/assets/e6e8c922-27e0-498f-9811-72be354c77bd)
 
-### Fire Log Pile [HappyWaffle5897](https://block-display.com/author/goodentity/) via [BDModels](https://block-display.com/)
-![fire log pile recipe](https://github.com/user-attachments/assets/11cbd0ab-b321-4536-84b1-423c42b6bf64)
+| Telescope [AlmazAr3](https://block-display.com/author/almazar/) via [BDModels](https://block-display.com/) | Sitting Skeleton [Miiidav](https://block-display.com/author/midav/) via [BDModels](https://block-display.com/) | Lamp [F0X_jL](https://block-display.com/author/f0x_jl/) via [BDModels](https://block-display.com/) |
+|-|-|-|
+| ![telescope recipe](https://github.com/user-attachments/assets/0c15f031-be93-49a7-9dc6-9038074d01cc) | ![sitting skeleton recipe](https://github.com/user-attachments/assets/517608ca-e8c7-4b8a-93bb-ccf6b4fa6057) | ![lamp recipe](https://github.com/user-attachments/assets/d6fb2f71-0ee5-4952-8210-16ffba3bb3fb)
 
-### Lamp [F0X_jL](https://block-display.com/author/f0x_jl/) via [BDModels](https://block-display.com/)
-![lamp recipe](https://github.com/user-attachments/assets/d6fb2f71-0ee5-4952-8210-16ffba3bb3fb)
-
-### Sitting Skeleton [Miiidav](https://block-display.com/author/midav/) via [BDModels](https://block-display.com/)
-![sitting skeleton recipe](https://github.com/user-attachments/assets/517608ca-e8c7-4b8a-93bb-ccf6b4fa6057)
-
-### Telescope [AlmazAr3](https://block-display.com/author/almazar/) via [BDModels](https://block-display.com/)
-![telescope recipe](https://github.com/user-attachments/assets/0c15f031-be93-49a7-9dc6-9038074d01cc)
 
 
