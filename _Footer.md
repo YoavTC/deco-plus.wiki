@@ -9,8 +9,10 @@
 |-|-|-|
 | ![telescope recipe](https://github.com/user-attachments/assets/0c15f031-be93-49a7-9dc6-9038074d01cc) | ![sitting skeleton recipe](https://github.com/user-attachments/assets/517608ca-e8c7-4b8a-93bb-ccf6b4fa6057) | ![lamp recipe](https://github.com/user-attachments/assets/d6fb2f71-0ee5-4952-8210-16ffba3bb3fb)
 
-| Round Barrel [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/) | Trash Can [Rasterio_](https://block-display.com/author/rasterio_/) via [BDModels](https://block-display.com/) | |
+| Round Barrel [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/) | Trash Can [Rasterio_](https://block-display.com/author/rasterio_/) via [BDModels](https://block-display.com/) | Window Barricades [KRiSinnit](https://block-display.com/author/luiginhoyt/) via [BDModels](https://block-display.com/) |
 |-|-|-|
-| ![round barrel recipe](https://github.com/user-attachments/assets/a2130eac-a784-4e73-9ea4-7bd429debff7) | ![trash can recipe](https://github.com/user-attachments/assets/5e404c30-2d43-4b49-93fc-5d372eb4de87) | ![recipe placeholder image](https://github.com/user-attachments/assets/f704634b-1596-40ef-8dac-de6ceadb1ff4) |
+| ![round barrel recipe](https://github.com/user-attachments/assets/a2130eac-a784-4e73-9ea4-7bd429debff7) | ![trash can recipe](https://github.com/user-attachments/assets/5e404c30-2d43-4b49-93fc-5d372eb4de87) | ![window barricades recipe](https://github.com/user-attachments/assets/1ebb711e-0369-4ee3-80cb-2aec9a77af4c) |
 
-
+| Bamboo Flower Cart [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/) |  |  |
+|-|-|-|
+| ![bamboo flower cart recipe](https://github.com/user-attachments/assets/cde5a310-2615-4c9b-b320-570dc8b476ee) | ![recipe placeholder image](https://github.com/user-attachments/assets/be18bf97-8e07-4581-b68a-689fac974f06) | ![recipe placeholder image](https://github.com/user-attachments/assets/be18bf97-8e07-4581-b68a-689fac974f06) |
