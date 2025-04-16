@@ -1,4 +1,5 @@
 # Decorations
+
 | Caution Sign [AlmazAr3](https://block-display.com/author/almazar/) via [BDModels](https://block-display.com/) | Controller [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/) | Fire Log Pile [HappyWaffle5897](https://block-display.com/author/goodentity/) via [BDModels](https://block-display.com/) |
 |-|-|-|
 | ![caution sign recipe](https://github.com/user-attachments/assets/2a4137eb-79b9-4d59-97f7-005ec175a50d) | ![controller recipe](https://github.com/user-attachments/assets/e6e8c922-27e0-498f-9811-72be354c77bd) | ![fire log pile recipe](https://github.com/user-attachments/assets/11cbd0ab-b321-4536-84b1-423c42b6bf64)
@@ -8,5 +9,6 @@
 |-|-|-|
 | ![telescope recipe](https://github.com/user-attachments/assets/0c15f031-be93-49a7-9dc6-9038074d01cc) | ![sitting skeleton recipe](https://github.com/user-attachments/assets/517608ca-e8c7-4b8a-93bb-ccf6b4fa6057) | ![lamp recipe](https://github.com/user-attachments/assets/d6fb2f71-0ee5-4952-8210-16ffba3bb3fb)
 
-
-
+| Round Barrel [DaftCraftYT](https://block-display.com/author/daftcraft/) via [BDModels](https://block-display.com/) | | |
+|-|-|-|
+| ![round barrel recipe](https://github.com/user-attachments/assets/a2130eac-a784-4e73-9ea4-7bd429debff7) | ![recipe placeholder image](https://github.com/user-attachments/assets/f704634b-1596-40ef-8dac-de6ceadb1ff4) | ![recipe placeholder image](https://github.com/user-attachments/assets/f704634b-1596-40ef-8dac-de6ceadb1ff4) |
